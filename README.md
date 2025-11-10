@@ -1,2 +1,2 @@
 # Demo 
-https://hapebeast-nft-ss.netlify.app/
+https://hapebeast-nft-ssu.netlify.app/
